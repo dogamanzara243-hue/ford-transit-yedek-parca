@@ -1,48 +1,132 @@
 [
   {
-    "id": "FT-1001",
-    "baslik": "Ford Transit  2.7 190p transit Komple Çıkma Motor (Euro 5)",
+    "id": "FT-2001",
+    "baslik": "Ford Transit 190 V T15 Turbolu Komple Motor",
     "kategori": "motor",
-    "durum": "İkinci El / Çıkma",
-    "uyumlu_model": "1993 - 2002 Transit ",
-    "oem_kodu": "BK3Q-6007-AA",
+    "uyumlu_model": "Ford Transit 190 V / T15 Kasa",
+    "oem_kodu": "T15-TURBO-190V",
+    "durum": "Çıkma Orijinal",
     "fiyat": "Fiyat Sorunuz",
-    "one_cikan": true,
     "gorseller": [
-       "https://raw.githubusercontent.com/dogamanzara243-hue/ford-transit-yedek-parca/main/data/img/Motor/images%20(10).jpeg",
-            "https://raw.githubusercontent.com/dogamanzara243-hue/ford-transit-yedek-parca/main/data/img/Motor/images%20(11).jpeg",
-            "https://raw.githubusercontent.com/dogamanzara243-hue/ford-transit-yedek-parca/main/data/img/Motor/images%20(12).jpeg",
-            "https://raw.githubusercontent.com/dogamanzara243-hue/ford-transit-yedek-parca/main/data/img/Motor/images%20(13).jpeg"
+      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
     ],
-    "aciklama": "Düşük kilometreli araçtan sökülmüş, kompresyon testleri yapılmış, muhayyer ve faturalı komple 2.2 TDCi motor."
+    "aciklama": "Ford Transit 190 V ve T15 serisi araçlarla uyumlu, muhayyer, kontrolleri yapılmış komple turbolu motor. Türkiye geneli anlaşmalı ambar ve kargo ile gönderim yapılır."
   },
   {
-    "id": "FT-1002",
-    "baslik": "Ford Transit V347 Ön Tampon ve Panjur Seti (Sıfır)",
-    "kategori": "kaporta",
-    "durum": "Sıfır Ürün",
-    "uyumlu_model": "2007 - 2013 Transit V347",
-    "oem_kodu": "6C11-17757-AA",
-    "fiyat": "4.250 TL",
-    "one_cikan": true,
-    "gorseller": [
-      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=800&q=80"
-    ],
-    "aciklama": "Birinci sınıf ithal sıfır ön tampon. Birebir kalıp uyumludur."
-  },
-  {
-    "id": "FT-1003",
-    "baslik": "Ford Transit 6 İleri Arkadan İtişli Komple Şanzıman (MT82)",
+    "id": "FT-2002",
+    "baslik": "Ford Transit 190 V V184 Komple Şanzıman",
     "kategori": "sanziman",
-    "durum": "İkinci El / Revizyonlu",
-    "uyumlu_model": "2012 - 2020 Transit",
-    "oem_kodu": "CC1R-7003-BD",
-    "fiyat": "28.500 TL",
-    "one_cikan": true,
+    "uyumlu_model": "Ford Transit 190 V / V184 Kasa",
+    "oem_kodu": "V184-SNZ-190V",
+    "durum": "Çıkma Orijinal",
+    "fiyat": "Fiyat Sorunuz",
     "gorseller": [
-      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
     ],
-    "aciklama": "Senkromeç ve bilya bakımları yapılmış, ötme ve vites atma sorunu olmayan garantili MT82 6 ileri şanzıman."
+    "aciklama": "Ford Transit 190 V ve V184 modeller için vites geçişleri sorunsuz, ötme ve atma yapmayan çıkma orijinal manuel şanzıman."
+  },
+  {
+    "id": "FT-2003",
+    "baslik": "Ford Transit 190 V T15 Devirdaim (Su Pompası)",
+    "kategori": "motor",
+    "uyumlu_model": "Ford Transit 190 V / T15",
+    "oem_kodu": "T15-DVR-8501",
+    "durum": "Çıkma Orijinal",
+    "fiyat": "Fiyat Sorunuz",
+    "gorseller": [
+      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    ],
+    "aciklama": "Ford Transit 190 V T15 motorlar için sağlam, sızdırmazlık kontrolleri yapılmış orijinal çıkma devirdaim su pompası."
+  },
+  {
+    "id": "FT-2004",
+    "baslik": "Ford Transit 190 V V363 EGR Valfi",
+    "kategori": "motor",
+    "uyumlu_model": "Ford Transit 190 V / V363 Kasa",
+    "oem_kodu": "V363-EGR-190",
+    "durum": "Çıkma Orijinal",
+    "fiyat": "Fiyat Sorunuz",
+    "gorseller": [
+      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    ],
+    "aciklama": "Ford Transit 190 V ve V363 serisi dizel motorlara uyumlu, temizlenmiş ve test edilmiş orijinal çıkma EGR valfi."
+  },
+  {
+    "id": "FT-2005",
+    "baslik": "Ford Transit 190 V Benzinli Çiftli Radyatör Fanı",
+    "kategori": "elektrik",
+    "uyumlu_model": "Ford Transit 190 V (Benzinli)",
+    "oem_kodu": "190V-FAN-DBL",
+    "durum": "Çıkma Orijinal",
+    "fiyat": "Fiyat Sorunuz",
+    "gorseller": [
+      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    ],
+    "aciklama": "Ford Transit 190 V benzinli modeller için pervaneleri kırık olmayan, motorları tam devir çalışan çiftli soğutma fanı."
+  },
+  {
+    "id": "FT-2006",
+    "baslik": "Ford Transit 120 / 120 V T15 Ön Far",
+    "kategori": "elektrik",
+    "uyumlu_model": "Ford Transit 120 / 120 V / T15",
+    "oem_kodu": "T15-FAR-120V",
+    "durum": "Çıkma Orijinal",
+    "fiyat": "Fiyat Sorunuz",
+    "gorseller": [
+      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    ],
+    "aciklama": "Ford Transit 120 ve 120 V T15 kasa araçlar için ayakları sağlam, camı temiz orijinal çıkma ön far."
+  },
+  {
+    "id": "FT-2007",
+    "baslik": "Ford Transit 120 / 120 V T15 Şarj Dinamosu",
+    "kategori": "elektrik",
+    "uyumlu_model": "Ford Transit 120 / 120 V / T15",
+    "oem_kodu": "T15-SRJ-120",
+    "durum": "Çıkma Orijinal",
+    "fiyat": "Fiyat Sorunuz",
+    "gorseller": [
+      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    ],
+    "aciklama": "Ford Transit 120 ve 120 V serisi için kömürleri ve diyot tablası kontrol edilmiş, şarj değerleri tam orijinal şarj dinamosu."
+  },
+  {
+    "id": "FT-2008",
+    "baslik": "Ford Transit 120 / 120 V Cam Silgi Mekanizması",
+    "kategori": "kaporta",
+    "uyumlu_model": "Ford Transit 120 / 120 V",
+    "oem_kodu": "120V-SLG-MEK",
+    "durum": "Çıkma Orijinal",
+    "fiyat": "Fiyat Sorunuz",
+    "gorseller": [
+      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    ],
+    "aciklama": "Ford Transit 120 ve 120 V kasalar için frezeleri sağlam, boşluk yapmayan komple cam silecek mekanizması ve motoru."
+  },
+  {
+    "id": "FT-2009",
+    "baslik": "Ford Transit 120 / 120 V V363 Egzoz Manifoldu",
+    "kategori": "motor",
+    "uyumlu_model": "Ford Transit 120 / 120 V / V363",
+    "oem_kodu": "V363-EGZ-120",
+    "durum": "Çıkma Orijinal",
+    "fiyat": "Fiyat Sorunuz",
+    "gorseller": [
+      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    ],
+    "aciklama": "Ford Transit 120 V ve V363 modellerle tam uyumlu, çatlağı veya kaynağı olmayan orijinal çıkma egzoz manifoldu."
+  },
+  {
+    "id": "FT-2010",
+    "baslik": "Ford Transit 120 / 120 V V363 Arka Kapı Kilit Karşılığı",
+    "kategori": "kaporta",
+    "uyumlu_model": "Ford Transit 120 / 120 V / V363",
+    "oem_kodu": "V363-KLT-ARK",
+    "durum": "Çıkma Orijinal",
+    "fiyat": "Fiyat Sorunuz",
+    "gorseller": [
+      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    ],
+    "aciklama": "Ford Transit 120 V ve V363 panelvan/kamyonet kasalar için aşınmamış orijinal arka kapı kilit karşılığı."
   }
 ]
