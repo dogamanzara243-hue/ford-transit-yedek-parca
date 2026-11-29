@@ -5,27 +5,30 @@ document.addEventListener('DOMContentLoaded', async () => {
             fetch(repoPrefix + '/data/ayarlar.json').then(r => r.json()),
             fetch(repoPrefix + '/data/kategoriler.json').then(r => r.json()),
             fetch(repoPrefix + '/data/ilanlar.json').then(r => r.json()),
-            fetch(repoPrefix + '/data/reklamlar.json').then(r => r.json())
+            fetch(repoPrefix + '/data/reklamlar.json').then(r => r.json()).catch(() => [])
         ]);
         
-        document.getElementById('header-baslik').textContent = ayarlar.dukkan_adi;
-        document.getElementById('header-slogan').textContent = ayarlar.slogan;
-        document.getElementById('footer-baslik').textContent = ayarlar.dukkan_adi;
-        document.getElementById('footer-adres').textContent = ayarlar.adres;
-        document.getElementById('footer-tel').textContent = ayarlar.telefon;
-        document.getElementById('footer-hakkimizda').textContent = ayarlar.hakkimizda_kisa;
+        if(document.getElementById('header-baslik')) document.getElementById('header-baslik').textContent = ayarlar.dukkan_adi;
+        if(document.getElementById('header-slogan')) document.getElementById('header-slogan').textContent = ayarlar.slogan;
+        if(document.getElementById('footer-baslik')) document.getElementById('footer-baslik').textContent = ayarlar.dukkan_adi;
+        if(document.getElementById('footer-adres')) document.getElementById('footer-adres').textContent = ayarlar.adres;
+        if(document.getElementById('footer-tel')) document.getElementById('footer-tel').textContent = ayarlar.telefon;
+        if(document.getElementById('footer-hakkimizda')) document.getElementById('footer-hakkimizda').textContent = ayarlar.hakkimizda_kisa;
 
         const il = ayarlar.iletisim;
-        document.getElementById('footer-sosyal').innerHTML = `
-            <a href="https://wa.me/${il.whatsapp_no}" target="_blank" class="btn-wp px-3 py-1.5 rounded text-xs font-bold"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-            <a href="${il.instagram_url}" target="_blank" class="btn-ig px-3 py-1.5 rounded text-xs font-bold"><i class="fa-brands fa-instagram"></i> Instagram</a>
-        `;
+        if(document.getElementById('footer-sosyal')) {
+            document.getElementById('footer-sosyal').innerHTML = `
+                <a href="https://wa.me/${il.whatsapp_no}" target="_blank" class="btn-wp px-3 py-1.5 rounded text-xs font-bold"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                <a href="${il.instagram_url}" target="_blank" class="btn-ig px-3 py-1.5 rounded text-xs font-bold"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            `;
+        }
 
-        document.getElementById('ust-butonlar-alani').innerHTML = (ayarlar.ust_butonlar || [])
-            .filter(b => b.aktif)
-            .map(b => `<a href="${b.link}" class="px-3 py-2 rounded-xl text-xs font-bold bg-white/10 hover:bg-vurgu text-white transition flex items-center gap-1.5"><i class="${b.ikon}"></i> ${b.metin}</a>`).join('');
+        if(document.getElementById('ust-butonlar-alani')) {
+            document.getElementById('ust-butonlar-alani').innerHTML = (ayarlar.ust_butonlar || [])
+                .filter(b => b.aktif)
+                .map(b => `<a href="${b.link}" class="px-3 py-2 rounded-xl text-xs font-bold bg-white/10 hover:bg-vurgu text-white transition flex items-center gap-1.5"><i class="${b.ikon}"></i> ${b.metin}</a>`).join('');
+        }
 
-        // Reklam Alanı Yükleme
         const ustReklam = (reklamlar || []).find(r => r.aktif && r.konum === 'ust_banner');
         const ustReklamAlani = document.getElementById('ust-reklam-alani');
         if (ustReklam && ustReklamAlani) {
@@ -52,7 +55,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             const resimler = ilan.gorseller && ilan.gorseller.length > 0 ? ilan.gorseller : [ilan.gorsel || 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3'];
             
             document.getElementById('ilan-detay-konteyner').innerHTML = `
-                <!-- Tam Boyutlu (Kırpılmayan) ve Tıklanabilir Ana Fotoğraf -->
                 <div onclick="tamEkranAc(document.getElementById('ana-fotograf').src)" class="relative group cursor-zoom-in mb-4 bg-slate-50 border border-slate-200 rounded-xl overflow-hidden flex items-center justify-center p-2 min-h-[250px] max-h-[550px]">
                     <img id="ana-fotograf" src="${resimler[0]}" class="max-w-full max-h-[520px] object-contain transition duration-300">
                     <div class="absolute bottom-3 right-3 bg-black/70 text-white text-xs px-3 py-1.5 rounded-lg flex items-center gap-1.5 backdrop-blur-sm">
@@ -60,7 +62,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                     </div>
                 </div>
 
-                <!-- Küçük Resim Galerisi (Thumbnail) -->
                 ${resimler.length > 1 ? `
                 <div class="flex gap-2 mb-6 overflow-x-auto pb-2">
                     ${resimler.map((img) => `
@@ -88,7 +89,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                     </a>
                 </div>
 
-                <!-- Tam Ekran Büyüteç (Lightbox) Penceresi -->
                 <div id="lightbox-modal" onclick="tamEkranKapat()" class="fixed inset-0 bg-black/90 z-[9999] hidden items-center justify-center p-4 backdrop-blur-sm cursor-zoom-out">
                     <button onclick="tamEkranKapat()" class="absolute top-4 right-4 bg-white/20 hover:bg-white/40 text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold transition">
                         <i class="fa-solid fa-xmark"></i>
@@ -121,7 +121,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 });
 
-// Tam ekran büyüteç açma / kapama fonksiyonları
 function tamEkranAc(resimUrl) {
     const modal = document.getElementById('lightbox-modal');
     const img = document.getElementById('lightbox-img');
@@ -140,7 +139,6 @@ function tamEkranKapat() {
     }
 }
 
-// ESC tuşu ile tam ekrandan çıkma desteği
 document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') tamEkranKapat();
 });
@@ -163,4 +161,4 @@ function kart(ilan, ayarlar) {
             </div>
         </div>
     </div>`;
-        }
+}
